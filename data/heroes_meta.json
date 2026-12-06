@@ -1,0 +1,1263 @@
+{
+  "102": {
+    "name": "npc_dota_hero_abaddon",
+    "roles": [
+      "Support",
+      "Carry",
+      "Durable"
+    ],
+    "complexity": 1
+  },
+  "108": {
+    "name": "npc_dota_hero_abyssal_underlord",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Disabler",
+      "Durable",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "73": {
+    "name": "npc_dota_hero_alchemist",
+    "roles": [
+      "Carry",
+      "Support",
+      "Durable",
+      "Disabler",
+      "Initiator",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "68": {
+    "name": "npc_dota_hero_ancient_apparition",
+    "roles": [
+      "Support",
+      "Disabler",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "1": {
+    "name": "npc_dota_hero_antimage",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "113": {
+    "name": "npc_dota_hero_arc_warden",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Nuker"
+    ],
+    "complexity": 3
+  },
+  "2": {
+    "name": "npc_dota_hero_axe",
+    "roles": [
+      "Initiator",
+      "Durable",
+      "Disabler",
+      "Carry"
+    ],
+    "complexity": 1
+  },
+  "3": {
+    "name": "npc_dota_hero_bane",
+    "roles": [
+      "Support",
+      "Disabler",
+      "Nuker",
+      "Durable"
+    ],
+    "complexity": 2
+  },
+  "65": {
+    "name": "npc_dota_hero_batrider",
+    "roles": [
+      "Initiator",
+      "Disabler",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "38": {
+    "name": "npc_dota_hero_beastmaster",
+    "roles": [
+      "Initiator",
+      "Disabler",
+      "Durable",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "4": {
+    "name": "npc_dota_hero_bloodseeker",
+    "roles": [
+      "Carry",
+      "Disabler",
+      "Nuker",
+      "Initiator"
+    ],
+    "complexity": 1
+  },
+  "62": {
+    "name": "npc_dota_hero_bounty_hunter",
+    "roles": [
+      "Escape",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "78": {
+    "name": "npc_dota_hero_brewmaster",
+    "roles": [
+      "Carry",
+      "Initiator",
+      "Durable",
+      "Disabler",
+      "Nuker"
+    ],
+    "complexity": 3
+  },
+  "99": {
+    "name": "npc_dota_hero_bristleback",
+    "roles": [
+      "Carry",
+      "Durable",
+      "Initiator",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "61": {
+    "name": "npc_dota_hero_broodmother",
+    "roles": [
+      "Carry",
+      "Pusher",
+      "Escape",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "96": {
+    "name": "npc_dota_hero_centaur",
+    "roles": [
+      "Durable",
+      "Initiator",
+      "Disabler",
+      "Nuker",
+      "Escape"
+    ],
+    "complexity": 1
+  },
+  "81": {
+    "name": "npc_dota_hero_chaos_knight",
+    "roles": [
+      "Carry",
+      "Disabler",
+      "Durable",
+      "Pusher",
+      "Initiator"
+    ],
+    "complexity": 1
+  },
+  "66": {
+    "name": "npc_dota_hero_chen",
+    "roles": [
+      "Support",
+      "Pusher"
+    ],
+    "complexity": 3
+  },
+  "56": {
+    "name": "npc_dota_hero_clinkz",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Pusher"
+    ],
+    "complexity": 2
+  },
+  "5": {
+    "name": "npc_dota_hero_crystal_maiden",
+    "roles": [
+      "Support",
+      "Disabler",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "55": {
+    "name": "npc_dota_hero_dark_seer",
+    "roles": [
+      "Initiator",
+      "Escape",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "119": {
+    "name": "npc_dota_hero_dark_willow",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Disabler",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "135": {
+    "name": "npc_dota_hero_dawnbreaker",
+    "roles": [
+      "Carry",
+      "Durable"
+    ],
+    "complexity": 1
+  },
+  "50": {
+    "name": "npc_dota_hero_dazzle",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "43": {
+    "name": "npc_dota_hero_death_prophet",
+    "roles": [
+      "Carry",
+      "Pusher",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "87": {
+    "name": "npc_dota_hero_disruptor",
+    "roles": [
+      "Support",
+      "Disabler",
+      "Nuker",
+      "Initiator"
+    ],
+    "complexity": 2
+  },
+  "69": {
+    "name": "npc_dota_hero_doom_bringer",
+    "roles": [
+      "Carry",
+      "Disabler",
+      "Initiator",
+      "Durable",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "49": {
+    "name": "npc_dota_hero_dragon_knight",
+    "roles": [
+      "Carry",
+      "Pusher",
+      "Durable",
+      "Disabler",
+      "Initiator",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "6": {
+    "name": "npc_dota_hero_drow_ranger",
+    "roles": [
+      "Carry",
+      "Disabler",
+      "Pusher"
+    ],
+    "complexity": 1
+  },
+  "107": {
+    "name": "npc_dota_hero_earth_spirit",
+    "roles": [
+      "Nuker",
+      "Escape",
+      "Disabler",
+      "Initiator",
+      "Durable"
+    ],
+    "complexity": 3
+  },
+  "7": {
+    "name": "npc_dota_hero_earthshaker",
+    "roles": [
+      "Support",
+      "Initiator",
+      "Disabler",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "103": {
+    "name": "npc_dota_hero_elder_titan",
+    "roles": [
+      "Initiator",
+      "Disabler",
+      "Nuker",
+      "Durable"
+    ],
+    "complexity": 2
+  },
+  "106": {
+    "name": "npc_dota_hero_ember_spirit",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Nuker",
+      "Disabler",
+      "Initiator"
+    ],
+    "complexity": 2
+  },
+  "58": {
+    "name": "npc_dota_hero_enchantress",
+    "roles": [
+      "Support",
+      "Pusher",
+      "Durable",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "33": {
+    "name": "npc_dota_hero_enigma",
+    "roles": [
+      "Disabler",
+      "Initiator",
+      "Pusher"
+    ],
+    "complexity": 2
+  },
+  "41": {
+    "name": "npc_dota_hero_faceless_void",
+    "roles": [
+      "Carry",
+      "Initiator",
+      "Disabler",
+      "Escape",
+      "Durable"
+    ],
+    "complexity": 2
+  },
+  "53": {
+    "name": "npc_dota_hero_furion",
+    "roles": [
+      "Carry",
+      "Pusher",
+      "Escape",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "121": {
+    "name": "npc_dota_hero_grimstroke",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Disabler",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "72": {
+    "name": "npc_dota_hero_gyrocopter",
+    "roles": [
+      "Carry",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "123": {
+    "name": "npc_dota_hero_hoodwink",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Escape",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "59": {
+    "name": "npc_dota_hero_huskar",
+    "roles": [
+      "Carry",
+      "Durable",
+      "Initiator"
+    ],
+    "complexity": 1
+  },
+  "74": {
+    "name": "npc_dota_hero_invoker",
+    "roles": [
+      "Carry",
+      "Nuker",
+      "Disabler",
+      "Escape",
+      "Pusher"
+    ],
+    "complexity": 3
+  },
+  "64": {
+    "name": "npc_dota_hero_jakiro",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Pusher",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "8": {
+    "name": "npc_dota_hero_juggernaut",
+    "roles": [
+      "Carry",
+      "Pusher",
+      "Escape"
+    ],
+    "complexity": 1
+  },
+  "90": {
+    "name": "npc_dota_hero_keeper_of_the_light",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "145": {
+    "name": "npc_dota_hero_kez",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Disabler"
+    ],
+    "complexity": 3
+  },
+  "23": {
+    "name": "npc_dota_hero_kunkka",
+    "roles": [
+      "Carry",
+      "Support",
+      "Disabler",
+      "Initiator",
+      "Durable",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "155": {
+    "name": "npc_dota_hero_largo",
+    "roles": [
+      "Durable",
+      "Disabler",
+      "Support"
+    ],
+    "complexity": 2
+  },
+  "104": {
+    "name": "npc_dota_hero_legion_commander",
+    "roles": [
+      "Carry",
+      "Disabler",
+      "Initiator",
+      "Durable",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "52": {
+    "name": "npc_dota_hero_leshrac",
+    "roles": [
+      "Carry",
+      "Support",
+      "Nuker",
+      "Pusher",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "31": {
+    "name": "npc_dota_hero_lich",
+    "roles": [
+      "Support",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "54": {
+    "name": "npc_dota_hero_life_stealer",
+    "roles": [
+      "Carry",
+      "Durable",
+      "Escape",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "25": {
+    "name": "npc_dota_hero_lina",
+    "roles": [
+      "Support",
+      "Carry",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "26": {
+    "name": "npc_dota_hero_lion",
+    "roles": [
+      "Support",
+      "Disabler",
+      "Nuker",
+      "Initiator"
+    ],
+    "complexity": 1
+  },
+  "80": {
+    "name": "npc_dota_hero_lone_druid",
+    "roles": [
+      "Carry",
+      "Pusher",
+      "Durable"
+    ],
+    "complexity": 3
+  },
+  "48": {
+    "name": "npc_dota_hero_luna",
+    "roles": [
+      "Carry",
+      "Nuker",
+      "Pusher"
+    ],
+    "complexity": 1
+  },
+  "77": {
+    "name": "npc_dota_hero_lycan",
+    "roles": [
+      "Carry",
+      "Pusher",
+      "Durable",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "97": {
+    "name": "npc_dota_hero_magnataur",
+    "roles": [
+      "Initiator",
+      "Disabler",
+      "Nuker",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "136": {
+    "name": "npc_dota_hero_marci",
+    "roles": [
+      "Support",
+      "Carry",
+      "Initiator",
+      "Disabler",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "129": {
+    "name": "npc_dota_hero_mars",
+    "roles": [
+      "Carry",
+      "Initiator",
+      "Disabler",
+      "Durable"
+    ],
+    "complexity": 1
+  },
+  "94": {
+    "name": "npc_dota_hero_medusa",
+    "roles": [
+      "Carry",
+      "Disabler",
+      "Durable"
+    ],
+    "complexity": 1
+  },
+  "82": {
+    "name": "npc_dota_hero_meepo",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Nuker",
+      "Disabler",
+      "Initiator",
+      "Pusher"
+    ],
+    "complexity": 3
+  },
+  "9": {
+    "name": "npc_dota_hero_mirana",
+    "roles": [
+      "Carry",
+      "Support",
+      "Escape",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "114": {
+    "name": "npc_dota_hero_monkey_king",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Disabler",
+      "Initiator"
+    ],
+    "complexity": 2
+  },
+  "10": {
+    "name": "npc_dota_hero_morphling",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Durable",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 3
+  },
+  "138": {
+    "name": "npc_dota_hero_muerta",
+    "roles": [
+      "Carry",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "89": {
+    "name": "npc_dota_hero_naga_siren",
+    "roles": [
+      "Carry",
+      "Support",
+      "Pusher",
+      "Disabler",
+      "Initiator",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "36": {
+    "name": "npc_dota_hero_necrolyte",
+    "roles": [
+      "Carry",
+      "Nuker",
+      "Durable",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "11": {
+    "name": "npc_dota_hero_nevermore",
+    "roles": [
+      "Carry",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "60": {
+    "name": "npc_dota_hero_night_stalker",
+    "roles": [
+      "Carry",
+      "Initiator",
+      "Durable",
+      "Disabler",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "88": {
+    "name": "npc_dota_hero_nyx_assassin",
+    "roles": [
+      "Disabler",
+      "Nuker",
+      "Initiator",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "76": {
+    "name": "npc_dota_hero_obsidian_destroyer",
+    "roles": [
+      "Carry",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "84": {
+    "name": "npc_dota_hero_ogre_magi",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Disabler",
+      "Durable",
+      "Initiator"
+    ],
+    "complexity": 1
+  },
+  "57": {
+    "name": "npc_dota_hero_omniknight",
+    "roles": [
+      "Support",
+      "Durable",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "111": {
+    "name": "npc_dota_hero_oracle",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Disabler",
+      "Escape"
+    ],
+    "complexity": 3
+  },
+  "120": {
+    "name": "npc_dota_hero_pangolier",
+    "roles": [
+      "Carry",
+      "Nuker",
+      "Disabler",
+      "Durable",
+      "Escape",
+      "Initiator"
+    ],
+    "complexity": 2
+  },
+  "44": {
+    "name": "npc_dota_hero_phantom_assassin",
+    "roles": [
+      "Carry",
+      "Escape"
+    ],
+    "complexity": 1
+  },
+  "12": {
+    "name": "npc_dota_hero_phantom_lancer",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Pusher",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "110": {
+    "name": "npc_dota_hero_phoenix",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Initiator",
+      "Escape",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "137": {
+    "name": "npc_dota_hero_primal_beast",
+    "roles": [
+      "Initiator",
+      "Durable",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "13": {
+    "name": "npc_dota_hero_puck",
+    "roles": [
+      "Initiator",
+      "Disabler",
+      "Escape",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "14": {
+    "name": "npc_dota_hero_pudge",
+    "roles": [
+      "Disabler",
+      "Initiator",
+      "Durable",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "45": {
+    "name": "npc_dota_hero_pugna",
+    "roles": [
+      "Nuker",
+      "Pusher"
+    ],
+    "complexity": 2
+  },
+  "39": {
+    "name": "npc_dota_hero_queenofpain",
+    "roles": [
+      "Carry",
+      "Nuker",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "51": {
+    "name": "npc_dota_hero_rattletrap",
+    "roles": [
+      "Initiator",
+      "Disabler",
+      "Durable",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "15": {
+    "name": "npc_dota_hero_razor",
+    "roles": [
+      "Carry",
+      "Durable",
+      "Nuker",
+      "Pusher"
+    ],
+    "complexity": 1
+  },
+  "32": {
+    "name": "npc_dota_hero_riki",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "131": {
+    "name": "npc_dota_hero_ringmaster",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Escape",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "86": {
+    "name": "npc_dota_hero_rubick",
+    "roles": [
+      "Support",
+      "Disabler",
+      "Nuker"
+    ],
+    "complexity": 3
+  },
+  "16": {
+    "name": "npc_dota_hero_sand_king",
+    "roles": [
+      "Initiator",
+      "Disabler",
+      "Support",
+      "Nuker",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "79": {
+    "name": "npc_dota_hero_shadow_demon",
+    "roles": [
+      "Support",
+      "Disabler",
+      "Initiator",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "27": {
+    "name": "npc_dota_hero_shadow_shaman",
+    "roles": [
+      "Support",
+      "Pusher",
+      "Disabler",
+      "Nuker",
+      "Initiator"
+    ],
+    "complexity": 1
+  },
+  "98": {
+    "name": "npc_dota_hero_shredder",
+    "roles": [
+      "Nuker",
+      "Durable",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "75": {
+    "name": "npc_dota_hero_silencer",
+    "roles": [
+      "Carry",
+      "Support",
+      "Disabler",
+      "Initiator",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "42": {
+    "name": "npc_dota_hero_skeleton_king",
+    "roles": [
+      "Carry",
+      "Support",
+      "Durable",
+      "Disabler",
+      "Initiator"
+    ],
+    "complexity": 1
+  },
+  "101": {
+    "name": "npc_dota_hero_skywrath_mage",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "28": {
+    "name": "npc_dota_hero_slardar",
+    "roles": [
+      "Carry",
+      "Durable",
+      "Initiator",
+      "Disabler",
+      "Escape"
+    ],
+    "complexity": 1
+  },
+  "93": {
+    "name": "npc_dota_hero_slark",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Disabler",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "128": {
+    "name": "npc_dota_hero_snapfire",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Disabler",
+      "Escape"
+    ],
+    "complexity": 1
+  },
+  "35": {
+    "name": "npc_dota_hero_sniper",
+    "roles": [
+      "Carry",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "67": {
+    "name": "npc_dota_hero_spectre",
+    "roles": [
+      "Carry",
+      "Durable",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "71": {
+    "name": "npc_dota_hero_spirit_breaker",
+    "roles": [
+      "Carry",
+      "Initiator",
+      "Disabler",
+      "Durable",
+      "Escape"
+    ],
+    "complexity": 1
+  },
+  "17": {
+    "name": "npc_dota_hero_storm_spirit",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Nuker",
+      "Initiator",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "18": {
+    "name": "npc_dota_hero_sven",
+    "roles": [
+      "Carry",
+      "Disabler",
+      "Initiator",
+      "Durable",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "127": {
+    "name": "npc_dota_hero_target_dummy",
+    "roles": [
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": null
+  },
+  "105": {
+    "name": "npc_dota_hero_techies",
+    "roles": [
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "46": {
+    "name": "npc_dota_hero_templar_assassin",
+    "roles": [
+      "Carry",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "109": {
+    "name": "npc_dota_hero_terrorblade",
+    "roles": [
+      "Carry",
+      "Pusher",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "29": {
+    "name": "npc_dota_hero_tidehunter",
+    "roles": [
+      "Initiator",
+      "Durable",
+      "Disabler",
+      "Nuker",
+      "Carry"
+    ],
+    "complexity": 1
+  },
+  "34": {
+    "name": "npc_dota_hero_tinker",
+    "roles": [
+      "Carry",
+      "Nuker",
+      "Pusher"
+    ],
+    "complexity": 2
+  },
+  "19": {
+    "name": "npc_dota_hero_tiny",
+    "roles": [
+      "Carry",
+      "Nuker",
+      "Pusher",
+      "Initiator",
+      "Durable",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "83": {
+    "name": "npc_dota_hero_treant",
+    "roles": [
+      "Support",
+      "Initiator",
+      "Durable",
+      "Disabler",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "95": {
+    "name": "npc_dota_hero_troll_warlord",
+    "roles": [
+      "Carry",
+      "Pusher",
+      "Disabler",
+      "Durable"
+    ],
+    "complexity": 2
+  },
+  "100": {
+    "name": "npc_dota_hero_tusk",
+    "roles": [
+      "Initiator",
+      "Disabler",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "85": {
+    "name": "npc_dota_hero_undying",
+    "roles": [
+      "Support",
+      "Durable",
+      "Disabler",
+      "Nuker"
+    ],
+    "complexity": 1
+  },
+  "70": {
+    "name": "npc_dota_hero_ursa",
+    "roles": [
+      "Carry",
+      "Durable",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "20": {
+    "name": "npc_dota_hero_vengefulspirit",
+    "roles": [
+      "Support",
+      "Initiator",
+      "Disabler",
+      "Nuker",
+      "Escape"
+    ],
+    "complexity": 1
+  },
+  "40": {
+    "name": "npc_dota_hero_venomancer",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Initiator",
+      "Pusher",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "47": {
+    "name": "npc_dota_hero_viper",
+    "roles": [
+      "Carry",
+      "Durable",
+      "Initiator",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "92": {
+    "name": "npc_dota_hero_visage",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Durable",
+      "Disabler",
+      "Pusher"
+    ],
+    "complexity": 3
+  },
+  "126": {
+    "name": "npc_dota_hero_void_spirit",
+    "roles": [
+      "Carry",
+      "Escape",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 2
+  },
+  "37": {
+    "name": "npc_dota_hero_warlock",
+    "roles": [
+      "Support",
+      "Initiator",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "63": {
+    "name": "npc_dota_hero_weaver",
+    "roles": [
+      "Carry",
+      "Escape"
+    ],
+    "complexity": 2
+  },
+  "21": {
+    "name": "npc_dota_hero_windrunner",
+    "roles": [
+      "Carry",
+      "Support",
+      "Disabler",
+      "Escape",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "112": {
+    "name": "npc_dota_hero_winter_wyvern",
+    "roles": [
+      "Support",
+      "Disabler",
+      "Nuker"
+    ],
+    "complexity": 2
+  },
+  "91": {
+    "name": "npc_dota_hero_wisp",
+    "roles": [
+      "Support",
+      "Escape",
+      "Nuker"
+    ],
+    "complexity": 3
+  },
+  "30": {
+    "name": "npc_dota_hero_witch_doctor",
+    "roles": [
+      "Support",
+      "Nuker",
+      "Disabler"
+    ],
+    "complexity": 1
+  },
+  "22": {
+    "name": "npc_dota_hero_zuus",
+    "roles": [
+      "Nuker",
+      "Carry"
+    ],
+    "complexity": 1
+  }
+}
